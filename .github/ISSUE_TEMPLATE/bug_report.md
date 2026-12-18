@@ -1,7 +1,7 @@
 ---
 name: Bug report
 about: Create a report to help us improve
-title: ''
+title: "[BUG] "
 labels: bug
 assignees: SamPhoenix91
 type: Bug
@@ -14,6 +14,8 @@ Thanks for taking the time to report a bug.
 Please don't include passwords, tokens, server addresses, IPTV provider
 links or anything else private. If a log or screenshot shows any of them,
 blur or remove them before posting.
+
+Replace the space with an x in the square brackets for multiple-choice questions i.e. [x]
 -->
 
 ## What happened
@@ -62,7 +64,6 @@ blur or remove them before posting.
 - [ ] Emby
 - [ ] IPTV (Xtream Codes or M3U)
 - [ ] Bulb
-- [ ] Not related to a server
 
 ## Problematic Source
 - [ ] Plex
@@ -74,7 +75,8 @@ blur or remove them before posting.
 
 **Server version, if you know it:** <!-- e.g. Jellyfin 10.11 -->
 
-## Playback details (if it's a playback problem) - Details can be found under Stream
+## Playback details (if it's a playback problem)
+<!-- Details can be found under Stream in the player -->
 
 - Video format / codec: <!-- e.g. MKV, HEVC 4K HDR10, if you know -->
 - Audio format: <!-- e.g. TrueHD Atmos, AAC -->
