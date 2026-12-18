@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Download – Lumen</title>
+  <meta name="description" content="Download Lumen: native apps for Apple TV, iPhone and iPad, apps for Android and Windows, and Lumen Server for Mac, Windows and Linux to watch in any browser.">
+  <meta name="theme-color" content="#07070f">
+  <meta property="og:title" content="Download Lumen">
+  <meta property="og:description" content="Lumen for Apple TV, iPhone, iPad, Android and Windows, plus a headless server for Mac, Windows and Linux.">
+  <meta property="og:image" content="https://lumen.nemul.dev/assets/icon.png">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/icon.png" alt="">Lumen</a>
+      <nav class="nav">
+        <a href="/#features">Features</a>
+        <a href="/download/" aria-current="page">Download</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/#contact" class="hide-sm">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <div class="rainbow-bar"></div>
+
+  <!--
+    How to publish a download:
+    Each platform has a <span class="btn soon-btn">Coming soon</span>.
+    When a build is ready, replace that span with a link, for example:
+
+      <a class="btn" href="https://apps.apple.com/app/idXXXXXXXXX">App Store</a>
+      <a class="btn" href="https://github.com/.../releases/latest/download/Lumen-Setup.exe">Download .exe</a>
+
+    Add class="btn ghost" for a secondary link (e.g. "Other versions").
+  -->
+
+  <main>
+    <section class="hero dl-hero">
+      <div class="wrap">
+        <h1>Get <span class="grad">Lumen</span></h1>
+        <p class="lede">Lumen is built for Apple first, with native apps for Apple TV, iPhone and iPad. It's also on Android and Windows, and Lumen Server for Mac, Windows and Linux lets you watch from any browser.</p>
+        <nav class="dl-jump" aria-label="Jump to">
+          <a class="chip" href="#apple">Apple</a>
+          <a class="chip" href="#android-windows">Android and Windows</a>
+          <a class="chip" href="#server">Lumen Server</a>
+        </nav>
+      </div>
+    </section>
+
+    <section id="apple" class="dl-section">
+      <div class="wrap">
+        <h2>Apple</h2>
+        <p class="sub">Lumen's home. Written natively in Swift for Apple TV, iPhone and iPad, with Apple's own player and the controls you know. New platform features arrive here first.</p>
+        <div class="grid three">
+          <div class="card dl">
+            <h3><span class="dot c5"></span>Apple TV</h3>
+            <p>tvOS app for the living room.</p>
+            <div class="dl-actions"><span class="btn soon-btn">Coming soon</span></div>
+          </div>
+          <div class="card dl">
+            <h3><span class="dot c1"></span>iPhone</h3>
+            <p>iOS app, with Play On to send what you're watching to the TV.</p>
+            <div class="dl-actions"><span class="btn soon-btn">Coming soon</span></div>
+          </div>
+          <div class="card dl">
+            <h3><span class="dot c6"></span>iPad</h3>
+            <p>iPadOS app, the same layout and settings on a bigger screen.</p>
+            <div class="dl-actions"><span class="btn soon-btn">Coming soon</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="android-windows" class="dl-section">
+      <div class="wrap">
+        <h2>Android and Windows</h2>
+        <p class="sub">Built with Flutter, with the same features as the Apple apps. Work here goes into keeping every platform in step first, with more native touches for each platform to follow.</p>
+        <div class="grid">
+          <div class="card dl">
+            <h3><span class="dot c4"></span>Android</h3>
+            <p>For Android phones, tablets and TV.</p>
+            <div class="dl-actions"><span class="btn soon-btn">Coming soon</span></div>
+          </div>
+          <div class="card dl">
+            <h3><span class="dot c5"></span>Windows</h3>
+            <p>Desktop app for Windows 10 and 11.</p>
+            <div class="dl-actions"><span class="btn soon-btn">Coming soon</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="server" class="dl-section">
+      <div class="wrap">
+        <h2>Lumen Server</h2>
+        <p class="sub">A headless build of Lumen with no window of its own. Run it on a Mac, a Windows PC or a Linux box and open Lumen in a web browser on any device on your network. It has the same features as the apps, except Play On and Watch Together.</p>
+        <div class="grid three">
+          <div class="card dl">
+            <h3><span class="dot c6"></span>macOS</h3>
+            <p>Runs in the background on a Mac.</p>
+            <div class="dl-actions"><span class="btn soon-btn">Coming soon</span></div>
+          </div>
+          <div class="card dl">
+            <h3><span class="dot c5"></span>Windows</h3>
+            <p>Runs in the background on a Windows PC.</p>
+            <div class="dl-actions"><span class="btn soon-btn">Coming soon</span></div>
+          </div>
+          <div class="card dl">
+            <h3><span class="dot c2"></span>Linux</h3>
+            <p>For a home server, NAS or any always-on Linux machine.</p>
+            <div class="dl-actions"><span class="btn soon-btn">Coming soon</span></div>
+          </div>
+        </div>
+        <div class="card how">
+          <h3>How it works</h3>
+          <ol>
+            <li>Install Lumen Server on a computer that stays on.</li>
+            <li>Start it, then open the address it shows in a browser on any device on your network.</li>
+            <li>Add your Plex, Jellyfin, Emby or IPTV servers, the same way you would in the apps.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Lumen</span>
+      <nav>
+        <a href="/download/">Download</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

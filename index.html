@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lumen – Plex, Jellyfin, Emby and IPTV for Apple TV, iPhone and iPad</title>
-  <meta name="description" content="Lumen is a media player for Plex, Jellyfin, Emby and IPTV on Apple TV, iPhone and iPad.">
+  <title>Lumen – Plex, Jellyfin, Emby and IPTV for Apple, Android, Windows and the web</title>
+  <meta name="description" content="Lumen is a media player for Plex, Jellyfin, Emby and IPTV on Apple TV, iPhone, iPad, Android and Windows, and in any browser with Lumen Server.">
   <meta name="theme-color" content="#07070f">
   <meta property="og:title" content="Lumen">
-  <meta property="og:description" content="A media player for Plex, Jellyfin, Emby and IPTV on Apple TV, iPhone and iPad.">
+  <meta property="og:description" content="A media player for Plex, Jellyfin, Emby and IPTV on Apple TV, iPhone, iPad, Android, Windows and the web.">
   <meta property="og:image" content="https://lumen.nemul.dev/assets/icon.png">
   <link rel="icon" type="image/png" href="/assets/favicon.png">
   <link rel="apple-touch-icon" href="/assets/icon.png">
@@ -19,6 +19,7 @@
       <a class="brand" href="/"><img src="/assets/icon.png" alt="">Lumen</a>
       <nav class="nav">
         <a href="#features">Features</a>
+        <a href="/download/">Download</a>
         <a href="/privacy/">Privacy</a>
         <a href="#contact" class="hide-sm">Contact</a>
       </nav>
@@ -31,8 +32,11 @@
       <div class="wrap">
         <img class="icon" src="/assets/icon.png" alt="Lumen app icon">
         <h1>Your media, <span class="grad">beautifully lit.</span></h1>
-        <p class="lede">Lumen is a media player for Plex, Jellyfin and Emby, plus IPTV live and on-demand, on Apple TV, iPhone and iPad.</p>
-        <p class="soon">Coming soon</p>
+        <p class="lede">Lumen is a media player for Plex, Jellyfin and Emby, plus IPTV live and on-demand. Built first for Apple TV, iPhone and iPad, natively in Swift, and also on Android, Windows and in any browser with Lumen Server.</p>
+        <div class="hero-cta">
+          <p class="soon">Coming soon</p>
+          <a class="btn ghost" href="/download/">See downloads</a>
+        </div>
         <div class="chips">
           <span class="chip">Plex</span>
           <span class="chip">Jellyfin</span>
@@ -41,6 +45,9 @@
           <span class="chip">Apple TV</span>
           <span class="chip">iPhone</span>
           <span class="chip">iPad</span>
+          <span class="chip">Android</span>
+          <span class="chip">Windows</span>
+          <span class="chip">Web</span>
         </div>
       </div>
     </section>
@@ -48,12 +55,12 @@
     <section id="about">
       <div class="wrap">
         <h2>What Lumen is</h2>
-        <p class="sub">Plex is the default and drives Home. Jellyfin and Emby servers sit alongside it, and IPTV adds live channels and an on-demand library you browse yourself. Everything plays through Apple's own player, with AetherEngine stepping in for formats Apple's player can't open.</p>
+        <p class="sub">Plex is the default and drives Home. Jellyfin and Emby servers sit alongside it, and IPTV adds live channels and an on-demand library you browse yourself. On Apple devices everything plays through Apple's own player, with AetherEngine stepping in for formats Apple's player can't open.</p>
         <div class="grid">
           <div class="card"><h3><span class="dot c1"></span>Your servers</h3><p>Plex, Jellyfin, Emby and IPTV, merged into one place.</p></div>
           <div class="card"><h3><span class="dot c3"></span>Private</h3><p>Lumen talks only to your servers, iCloud and your own devices, with a title-only lookup for subtitles and skip times.</p></div>
-          <div class="card"><h3><span class="dot c4"></span>Apple's player</h3><p>Native playback with the controls you know, and AetherEngine as a fallback for everything else.</p></div>
-          <div class="card"><h3><span class="dot c5"></span>Every screen</h3><p>One app, the same layout and settings on Apple TV, iPhone and iPad.</p></div>
+          <div class="card"><h3><span class="dot c4"></span>Apple's player</h3><p>On Apple TV, iPhone and iPad: native playback with the controls you know, and AetherEngine as a fallback for everything else.</p></div>
+          <div class="card"><h3><span class="dot c5"></span>Every screen</h3><p>Apple-first, with native Swift apps for Apple TV, iPhone and iPad. Android, Windows and Lumen Server share the same features and settings. <a href="/download/">Get Lumen</a>.</p></div>
         </div>
       </div>
     </section>
@@ -74,9 +81,9 @@
           <div class="card"><h3><span class="dot c3"></span>Skip intro and credits</h3><p>Jump straight to the good part.</p></div>
           <div class="card"><h3><span class="dot c4"></span>Up Next</h3><p>The next episode is ready when the credits roll.</p></div>
           <div class="card"><h3><span class="dot c5"></span>Profiles</h3><p>Each profile links to its own user on Plex, Jellyfin and Emby, with its own progress.</p></div>
-          <div class="card"><h3><span class="dot c6"></span>Sync between your devices</h3><p>iCloud Sync and Local Network Sync keep your setup the same on every device you own, with everything sent between them encrypted.</p></div>
+          <div class="card"><h3><span class="dot c6"></span>Sync between your devices</h3><p>Local Network Sync keeps your setup the same on every device you own, on every platform, with everything sent between them encrypted. On Apple devices, iCloud Sync can do the same.</p></div>
           <div class="card"><h3><span class="dot c4"></span>Watch history, everywhere</h3><p>Every position is saved and sent back to your Plex, Jellyfin or Emby server, so each device picks up where you left off.</p></div>
-          <div class="card"><h3><span class="dot c1"></span>Play On and Watch Together</h3><p>Send what you're watching to another of your devices, or watch in step with them.</p></div>
+          <div class="card"><h3><span class="dot c1"></span>Play On and Watch Together</h3><p>Send what you're watching to another of your devices, or watch in step with them. Not available in Lumen Server.</p></div>
           <div class="card"><h3><span class="dot c2"></span>Radarr and Sonarr requests</h3><p>Request films and shows straight to your own Radarr and Sonarr.</p></div>
           <div class="card"><h3><span class="dot c3"></span>IPTV, your way</h3><p>Live channels plus on-demand films and series, always visible and browsed by you.</p></div>
         </div>
@@ -88,7 +95,7 @@
         <h2>Privacy</h2>
         <p class="sub">Lumen has no accounts of its own, no analytics and no tracking. The short version is below; the <a href="/privacy/">full privacy policy</a> has the details.</p>
         <ul>
-          <li><strong>Sign-ins stay with you.</strong> Server and provider sign-ins are kept in your device's Keychain. With iCloud Sync on, they're also stored in CloudKit's end-to-end encrypted fields, and nowhere else.</li>
+          <li><strong>Sign-ins stay with you.</strong> Server and provider sign-ins are kept on your device, in the Keychain on Apple devices. On Apple devices with iCloud Sync on, they're also stored in CloudKit's end-to-end encrypted fields, and nowhere else.</li>
           <li><strong>No analytics, no tracking.</strong> Lumen doesn't collect usage data and has no accounts of its own.</li>
           <li><strong>Only your servers.</strong> Your media and sign-ins go only to the servers and providers you add.</li>
           <li><strong>Lookups know the title, not you.</strong> To find subtitles and intro timings, Lumen sends only the title's IMDb ID (with season and episode numbers for a TV episode). It never sends your account, sign-ins, file names or library.</li>
@@ -111,6 +118,7 @@
     <div class="wrap">
       <span>© 2026 Lumen</span>
       <nav>
+        <a href="/download/">Download</a>
         <a href="/privacy/">Privacy</a>
         <a href="#contact">Contact</a>
       </nav>

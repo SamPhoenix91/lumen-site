@@ -130,3 +130,28 @@ section .sub { color: var(--muted); margin: 0 0 32px; max-width: 760px; }
 .site-footer nav { display: flex; gap: 18px; }
 .site-footer a { color: var(--muted); }
 .site-footer a:hover { color: var(--text); }
+
+/* Download */
+.dl-hero { padding-bottom: 24px; }
+.dl-hero h1 { margin-top: 0; }
+.dl-jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 28px; }
+.dl-jump .chip:hover { text-decoration: none; border-color: rgba(255,255,255,.25); }
+.dl-section { padding: 40px 0; }
+.card.dl { display: flex; flex-direction: column; }
+.card.dl p { flex: 1; }
+.dl-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.btn {
+  display: inline-block; padding: 9px 18px; border-radius: 999px; font-size: 15px; font-weight: 600;
+  color: var(--text); border: 1px solid transparent;
+  background: linear-gradient(var(--bg-2), var(--bg-2)) padding-box, var(--rainbow) border-box;
+}
+.btn:hover { text-decoration: none; box-shadow: 0 6px 24px rgba(138, 92, 255, 0.3); }
+.btn.ghost { background: var(--card); border-color: var(--card-border); }
+.btn.soon-btn { background: var(--card); border-color: var(--card-border); color: var(--muted); font-weight: 500; cursor: default; }
+.btn.soon-btn:hover { box-shadow: none; }
+.card.how { margin-top: 16px; }
+.card.how ol { margin: 6px 0 0; padding-left: 20px; color: var(--muted); font-size: 15.5px; }
+.card.how li { margin: 0 0 4px; }
+.dl-section { scroll-margin-top: 60px; }
+.hero-cta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; margin-top: 26px; }
+.hero-cta .soon { margin: 0; }
