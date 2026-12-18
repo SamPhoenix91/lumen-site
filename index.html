@@ -18,7 +18,8 @@
     <div class="wrap">
       <a class="brand" href="/"><img src="/assets/icon.png" alt="">Lumen</a>
       <nav class="nav">
-        <a href="#features">Features</a>
+        <a href="#features" class="hide-sm">Features</a>
+        <a href="/bulb/">Bulb</a>
         <a href="/download/">Download</a>
         <a href="/privacy/">Privacy</a>
         <a href="#contact" class="hide-sm">Contact</a>
@@ -42,6 +43,7 @@
           <span class="chip">Jellyfin</span>
           <span class="chip">Emby</span>
           <span class="chip">IPTV</span>
+          <span class="chip">Bulb</span>
           <span class="chip">Apple TV</span>
           <span class="chip">iPhone</span>
           <span class="chip">iPad</span>
@@ -57,7 +59,7 @@
         <h2>What Lumen is</h2>
         <p class="sub">Plex is the default and drives Home. Jellyfin and Emby servers sit alongside it, and IPTV adds live channels and an on-demand library you browse yourself. On Apple devices everything plays through Apple's own player, with AetherEngine stepping in for formats Apple's player can't open.</p>
         <div class="grid">
-          <div class="card"><h3><span class="dot c1"></span>Your servers</h3><p>Plex, Jellyfin, Emby and IPTV, merged into one place.</p></div>
+          <div class="card"><h3><span class="dot c1"></span>Your servers</h3><p>Plex, Jellyfin, Emby and IPTV, merged into one place, plus <a href="/bulb/">Bulb</a> for hosting your own.</p></div>
           <div class="card"><h3><span class="dot c3"></span>Private</h3><p>Lumen talks only to your servers, iCloud and your own devices, with a title-only lookup for subtitles and skip times.</p></div>
           <div class="card"><h3><span class="dot c4"></span>Apple's player</h3><p>On Apple TV, iPhone and iPad: native playback with the controls you know, and AetherEngine as a fallback for everything else.</p></div>
           <div class="card"><h3><span class="dot c5"></span>Every screen</h3><p>Apple-first, with native Swift apps for Apple TV, iPhone and iPad. Android, Windows and Lumen Server are built to match them, with the same features and settings. <a href="/download/">Get Lumen</a>.</p></div>
@@ -90,6 +92,14 @@
       </div>
     </section>
 
+    <section id="bulb" class="bulb">
+      <div class="wrap">
+        <h2>Bulb</h2>
+        <p class="sub">Bulb is an open-source, self-hosted server built to go with Lumen, and it runs in Docker. Host your own films, shows and live channels on it, and Lumen gives it a tab of its own.</p>
+        <a class="btn ghost" href="/bulb/">More about Bulb</a>
+      </div>
+    </section>
+
     <section id="privacy" class="privacy">
       <div class="wrap">
         <h2>Privacy</h2>
@@ -118,6 +128,7 @@
     <div class="wrap">
       <span>© 2026 Lumen</span>
       <nav>
+        <a href="/bulb/">Bulb</a>
         <a href="/download/">Download</a>
         <a href="/privacy/">Privacy</a>
         <a href="#contact">Contact</a>
