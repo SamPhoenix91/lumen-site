@@ -34,14 +34,16 @@
     When a build is ready, replace that span with a link, for example:
 
       <a class="btn" href="https://apps.apple.com/app/idXXXXXXXXX">App Store</a>
-      <a class="btn" href="/downloads/windows/Lumen-Setup.exe">Download .exe</a>
+      <a class="btn" href="https://github.com/SamPhoenix91/lumen-site/releases/latest/download/Lumen-Setup.exe">Download .exe</a>
 
-    Builds live in /downloads/ (see downloads/README.md for which folder is which):
-      Android                 /downloads/android/
-      Windows                 /downloads/windows/
-      Lumen Server macOS      /downloads/server/macos/
-      Lumen Server Windows    /downloads/server/windows/
-      Lumen Server Linux      /downloads/server/linux/
+    Builds are GitHub Release assets on the public SamPhoenix91/lumen-site repo.
+    A releases/latest/download/<file> link always serves the newest release, so keep
+    these file names the same in every release and the links never need changing:
+      Android                 https://github.com/SamPhoenix91/lumen-site/releases/latest/download/Lumen.apk
+      Windows                 https://github.com/SamPhoenix91/lumen-site/releases/latest/download/Lumen-Setup.exe
+      Lumen Server macOS      https://github.com/SamPhoenix91/lumen-site/releases/latest/download/LumenServer-macOS.zip
+      Lumen Server Windows    https://github.com/SamPhoenix91/lumen-site/releases/latest/download/LumenServer-Windows.zip
+      Lumen Server Linux      https://github.com/SamPhoenix91/lumen-site/releases/latest/download/LumenServer-Linux.tar.gz
     The Apple apps link to the App Store or TestFlight instead.
 
     Add class="btn ghost" for a secondary link (e.g. "Other versions").
